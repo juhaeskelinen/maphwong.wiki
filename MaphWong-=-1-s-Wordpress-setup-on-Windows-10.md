@@ -2,6 +2,6 @@
 1. Clone this repository or download is as a zip file and extract the content to local Windows 10 machine.
    You get a "star.bat" -script and "tools" -folder.
    This folder contains the tools needed for the setup.
-1. Launch the "startup.bat" (that is the 1 second task on your side) and see how the script downloads and configures 
+1. Launch the "star.bat" -script (that is the 1 second task on your side) and see how the script downloads and configures 
    Wordpress development environment for you.
 1. When ready, the script opens a web browser to your newly created Wordpress. Just note the web page URL and start developing.

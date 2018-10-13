@@ -1,4 +1,4 @@
-# 1 second setup of WordPress development environment with MariaDB, PHP, WordPress, and Nginx on Windows 10
+# One second setup of WordPress development environment with MariaDB, PHP, WordPress, and Nginx on Windows 10
 1. Clone this repository or download it as a zip-file and extract the content to your local Windows 10 machine.
    You get a "start.bat"-script and "tools"-folder.
    This folder contains the tools needed by the setup.

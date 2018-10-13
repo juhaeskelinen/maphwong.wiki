@@ -5,4 +5,4 @@
 1. Launch the "start.bat"-script (that is the 1 second task on your side) and see how the script downloads and configures a local WordPress development environment for you.
 1. When ready, the script opens a web browser with your newly created WordPress-site.
    Just note the site URL, and your username and password.
-1. start developing.
+1. Start developing.
